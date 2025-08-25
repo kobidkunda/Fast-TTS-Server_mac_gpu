@@ -1,0 +1,23 @@
+# requirements.txt - A known-working set of packages for Coqui XTTSv2
+
+# The core TTS library. Version 0.22.0 is the last stable version before major API changes.
+TTS==0.22.0
+
+# The critical dependency. Version 4.35.2 is compatible with TTS v0.22.0 and avoids the 'dict_keys' error.
+transformers==4.35.2
+
+# The protobuf library must be older than version 4.
+protobuf<4.0
+
+# Core machine learning libraries
+torch
+torchaudio
+
+# FastAPI server components
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Libraries for audio processing
+numpy
+scipy
